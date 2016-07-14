@@ -1,1 +1,280 @@
-Welcome to the tools wiki!
+##Table of contents
+
+- [Getting started with Gopei](getting-started-with-gopei)
+- [Working with Gopei](working-with-gopei)
+  - [Before install](before-install)
+  - [Install in beginer mode](install-in-beginer-mode)
+  - [Install in advanced mode](install-in-advanced-mode)
+  - Other options
+    - [Install in server mode](install-in-server-mode)
+    - [Install in classroom mode](install-in-classroom-mode)
+    - [Install with no QT libs](install-with-no-qt-libs)
+    - [Uninstall](unistall)
+    - [Uninstall all](uninstall-all)
+    - [Help](help)
+    - [Version](version)
+  - [After install](after-install)
+  - [Using git from LiteIDE](using-git-from-liteide)
+  - [Using go from Terminal](using-go-from-terminal)
+  - [Practical example to start a colaborative project](practical-example-to-start-a-colaborative-project)
+  - [Make talks and articles](make-talks-and-articles)
+  - [Install debugger](install-debugger)
+- [Troubleshooting](troubleshooting)
+- [Known issues](known-issues)
+- [Platform Specific Information](platform-specific-information)
+- [Release Specific Information](release-specific-information)
+- [Articles](articles)
+
+
+## Getting started with Gopei
+
+[Download](https://github.com/geosoft1/tools/archive/master.zip) anywhere and unarchive. From Terminal go to the `tools` folder and simply run:
+
+        ./gopei
+
+Use `` -h `` switch to see all options.
+
+Run periodicaly or if compiler/ide versions change to update the system. Projects are never affected if you overinstall.
+
+Note that your system must have `bash`,`curl` and `git` installed before. Also, some systems need additional packages described in the [Platform Specific Information](#platform-specific-information).
+
+## Working with Gopei
+
+#### Before install
+
+Gopei create `GOPATH` in `$HOME` but if you keep this folder in other place don't forget to make a link to that location (e.g `ln -s ~/my/src`).
+
+#### Install in beginer mode
+
+        ./gopei
+
+Gopei will install the last version of [golang](http://golang.org) compiler and a stable version of [LiteIDE](https://github.com/visualfc/liteide). Also will link go compiler with LiteIDE. No root rights are required.
+
+#### Install in advanced mode
+
+        ./gopei -g
+
+This option activate full mode (clasic+git suport). You must have a Github account and `git` installed.
+You will be asked for user and email and Gopei will generate a ssh key for use with git server.
+
+Also you must provide a password. You also may set no password or for simplicity you can use the Github account password. You will be asked for this password at any push on server.
+
+        Enter passphrase (empty for no passphrase): 
+        Enter same passphrase again: 
+
+Next you will be asked for Github account password. Do not confuse with previous password.
+
+        Password:
+
+Now the new key are deployed on Github. You will be asked again for phassphrase to check if the key work.
+
+        Checking the keys...
+        Enter passphrase for key '/home/george/.ssh/id_rsa': 
+        Hi geosoft1! You've successfully authenticated, but GitHub does not provide shell access.
+
+Note that if you reinstall with `` -g `` Gopei will look for existing ssh key and git profile to not override them.
+If you uninstall with `` --all `` new key will be generate on Github. Old keys can be delete manualy from [Personal settings/SSH keys](https://github.com/settings/ssh).
+
+Remember that sometime key deploy can be very slow during Github mentenance. Just be patience or reinstall later.
+
+#### Install in server mode
+
+        ./gopei -s
+ 
+Install golang compiler only.
+
+
+#### Install in classroom mode
+
+        ./gopei -c
+
+This option activate classroom mode. No settings are preserved after closing LiteIDE.
+
+#### Install with no QT libs
+
+        ./gopei -q
+
+This option remove Qt libs to solve conflict problems on some systems.
+
+#### Uninstall
+
+        ./gopei -u
+
+Uninstall all but not ssh keys and git profile.
+
+#### Uninstall all
+
+        ./gopei -U
+
+Uninstall all and ssh keys (`.ssh` folder) and git profile (`.gitconfig` file). Be carefuly with this option if you have other keys in `.ssh` folder. Also keep safe `.ssh` folder and `.gitconfig` file to avoid keys regeneration at every update.
+
+Note that `-U` don't delete the key from Github but local. You must authenticate on Github for.
+
+The uninstall process don't delete go programs folder. `-U` option will delete `.local/share/data/liteide/goplay` folder.
+
+#### Help
+
+        ./gopei -h
+
+Short help message.
+
+#### Version
+
+        ./gopei -v
+
+Show Gopei shell version.
+
+Note that some options can be combined (e.g `-cg`).
+
+#### After install
+
+If you update to new version of go compiler some programs dependencies like sql driver **must** be get and compiled again. Do `Build|Get` in LiteIDE if your program doesn't compile.
+
+If you use Ubuntu Unity interface right click on Gopei launcher icon show some usefull options.
+
+* golang.org
+* HTTP server (localhost:8080)
+* GOPATH
+* github.com/username
+
+#### Using git from LiteIDE
+
+`` ctrl+` `` will provide a list of git commands like
+
+        git add filename                   add filename to repo
+        git commit -m "-" -a               commit changes to repo
+        git push                           push changes to Github
+        git pull                           pull changes from Github
+        tools/clone githubusername/projectname   (e.g. clone geosoft1/tools)
+        tools/repo                               create repo from your current project directory
+        tools/install                            install some useful tools like delve and presenter
+
+These commands are generally sufficient but it is possible to receive some suggestions from git server in certain situations. Use those commands when you will be asked.
+
+Remember to use commands only if a file from project is open in editor, otherwise will fail. Except from this rule `clone` command.
+
+#### Using go from Terminal
+
+Is recomanded to work in LiteIDE but Gopei set environment for go in .bashrc so is posible to use Terminal.
+
+         cd $GOPATH
+         cd src/HelloWorld/
+         go build
+         go install
+         ~/go-programs/bin/HelloWorld
+
+If the program have dependecies do go get command before go build
+
+         go get github.com/user/repository
+
+#### Practical example to start a colaborative project
+
+* Create a git acoount on Github.
+* Open Terminal and run `./gopei -g`
+* Enter user,email and password used with Github and wait setup to complete.
+* Start LiteIDE and create new project Go1 Simple Project.
+* At name write `github.com/githubuser/projectname`
+* Open `main.go` from this project.
+* Press `` ctrl+` ``
+* Use `repo`. You will be asked for password twice. Now your project will magicaly became a repo on Github.
+* Use `git add filename` or simply `git add *` to add other files to your repo as you wish.
+* Use `git commit -m "-" -a` and `git push` to push files to Github. Note that first time you will need to use `git push origin master` but not if you use `repo` command.
+* Use `clone github.com/projectname` to clone projects.
+
+Remember that you can't remove a repository from Gopei. You must authenticate on Github for.
+
+#### Make talks and articles
+
+Real gophers make [talks](talks.golang.org) and [articles](blog.golang.org) based on Google [present](http://godoc.org/golang.org/x/tools/present) package. LiteIDE know markdown format. You just need to add the presenter.
+
+* Start LiteIDE press `` ctrl+` `` and execute `install present` only once, first time.
+* Create a new directory named `talks` in $GOPATH/src or in $GOPATH/src/github.com/gituser.
+* Create new project Go Present Slide File. Use Location/Browse to put it in your talks directory.
+* Open and edit your presentation (see [present](http://godoc.org/golang.org/x/tools/present) package for how to).
+* Execute `present` to start presentation server.
+* Go to `View|WebKitBrowser` menu or in your favorite browser open [http://127.0.0.1:3999](http://127.0.0.1:3999) and click on your `.slide` file.
+* With the arrows keys navigate through the presentation.
+
+#### Install debugger
+
+Default gdb is not proper for debugging go programs. A good debugger is [delve](github.com/derekparker/delve). LiteIDE has support for. All you need to do is to install the debugger.
+
+* Start LiteIDE press `` ctrl+` `` and execute once `install delve`.
+* Select `Debug|debugger/delve` from LiteIDE menu.
+* Use `F5`, `F10` and `F11` to debug your code.
+
+## Troubleshooting
+
+        sourceforge.com website is temporarily in static offline mode.
+
+        github.com website is temporarily in static offline mode.
+
+        fatal: remote error: 
+          GitHub is offline for maintenance. See http://status.github.com for more info.
+
+Due to maintenance procedure those sites may be inaccessible. You must try later. Also check your internet connection and restrictions.
+
+        Permission denied (publickey).
+
+You enter a wrong password. Reinstall and check the password.
+
+Note that are sistems where Qt may conflict. Just remove Qt from LiteIDE if wont start or use `-q`.
+
+        rm liteide/lib/liteide/libQt*.*
+
+Also, check [Platform Specific Information](platform-specific-information) for prequisites needed on some systems.
+
+## Known issues
+
+* no support for localization on OS X yet
+* `.fonts` folder is not used on some systems so a Monospace font must be manualy set in LiteIDE
+
+## Platform Specific Information
+
+Gopei is build around `bash` and `curl`. Ubuntu and OS X have them by default but other systems may need to install them. Also you may need to install `git`. See your package manager to find howto (a few examples below):
+
+* Install `git` on OS X
+
+        xcode-select --install
+ 
+* Trisquel, Debian, Kubuntu and Mint need `curl` and `git`
+
+        sudo apt-get install curl git
+
+* Fedora need `libpng12` for LiteIDE
+
+        sudo yum install libpng12 git
+
+* OpenSUSE `libpng12` is named `libpng12-0`
+
+        sudo zypper in libpng12-0 git
+
+* Sabayon `libpng12` is named `libpng:1.2`
+
+        sudo equo install libpng:1.2 --ask
+
+* FreeBSD need `bash` installed. Also `bash` must be runed before working in golang.
+
+        pkg install bash curl git
+        bash
+
+## Release Specific Information
+
+**Gopei shell work with**
+
+* OS X 10.11 El Capitan
+* Ubuntu 12, 14, 16, +Server, Lubuntu 16, Kubuntu 16
+* Debian 8
+* Mint 17
+* Trisquel 7
+* OpenSUSE 42
+* FreeBSD 10
+* Fedora 24
+* Sabayon 16
+
+## Articles
+
+- [http://www.webupd8.org/2014/09/easily-install-latest-golang-compiler.html](http://www.webupd8.org/2014/09/easily-install-latest-golang-compiler.html)
+- [https://www.edivaldobrito.com.br/como-instalar-facilmente-o-compilador-e-varios-outros-itens-relacionados-a-linguagem-go/](https://www.edivaldobrito.com.br/como-instalar-facilmente-o-compilador-e-varios-outros-itens-relacionados-a-linguagem-go/)
+- [http://sperse3.rssing.com/chan-3433311/all_p133.html](http://sperse3.rssing.com/chan-3433311/all_p133.html)
+- [http://golangweekly.com/issues/77](http://golangweekly.com/issues/77)
