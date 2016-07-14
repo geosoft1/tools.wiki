@@ -222,7 +222,7 @@ Note that are sistems where Qt may conflict. Just remove Qt from LiteIDE if wont
 
         rm liteide/lib/liteide/libQt*.*
 
-Also, check [Platform Specific Information](platform-specific-information) for prequisites needed on some systems.
+Also, check [Platform Specific Information](#platform-specific-information) for prequisites needed on some systems.
 
 ## Known issues
 
