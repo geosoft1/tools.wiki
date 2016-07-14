@@ -197,7 +197,7 @@ Real gophers make [talks](https://talks.golang.org) and [articles](https://blog.
 
 #### Install debugger
 
-Default gdb is not proper for debugging go programs. A good debugger is [delve](github.com/derekparker/delve). LiteIDE has support for. All you need to do is to install the debugger.
+Default gdb is not proper for debugging go programs. A good debugger is [delve](https://github.com/derekparker/delve). LiteIDE has support for. All you need to do is to install the debugger.
 
 * Start LiteIDE press `` ctrl+` `` and execute once `install delve`.
 * Select `Debug|debugger/delve` from LiteIDE menu.
