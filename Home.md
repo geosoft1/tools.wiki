@@ -228,6 +228,7 @@ Also, check [Platform Specific Information](#platform-specific-information) for 
 
 * no support for localization on OS X yet
 * `.fonts` folder is not used on some systems so a Monospace font must be manualy set in LiteIDE
+* `delve` has a issue on OS X (could not launch process: could not fork/exec) and can't be used under LiteIDE.
 
 ## Platform Specific Information
 
