@@ -1,6 +1,6 @@
 ##Table of contents
 
-- [Getting started with Gopei](getting-started-with-gopei)
+- [Getting started with Gopei](#getting-started-with-gopei)
 - [Working with Gopei](working-with-gopei)
   - [Before install](before-install)
   - [Install in beginer mode](install-in-beginer-mode)
