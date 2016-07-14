@@ -28,7 +28,7 @@
 
 ## Getting started with Gopei
 
-[Download](https://github.com/geosoft1/tools/archive/master.zip) anywhere and unarchive. From Terminal go to the `tools` folder and simply run:
+[Download](https://github.com/geosoft1/tools/archive/master.zip) anywhere and unarchive. From Terminal go to the `tools-master` folder and simply run:
 
         ./gopei
 
