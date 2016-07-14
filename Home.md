@@ -185,7 +185,7 @@ Remember that you can't remove a repository from Gopei. You must authenticate on
 
 #### Make talks and articles
 
-Real gophers make [talks](talks.golang.org) and [articles](blog.golang.org) based on Google [present](http://godoc.org/golang.org/x/tools/present) package. LiteIDE know markdown format. You just need to add the presenter.
+Real gophers make [talks](https://talks.golang.org) and [articles](https://blog.golang.org) based on Google [present](http://godoc.org/golang.org/x/tools/present) package. LiteIDE know markdown format. You just need to add the presenter.
 
 * Start LiteIDE press `` ctrl+` `` and execute `install present` only once, first time.
 * Create a new directory named `talks` in $GOPATH/src or in $GOPATH/src/github.com/gituser.
