@@ -110,7 +110,7 @@ Uninstall all and ssh keys (`.ssh` folder) and git profile (`.gitconfig` file). 
 
 Note that `-U` don't delete the key from Github but local. You must authenticate on Github for.
 
-The uninstall process don't delete go programs folder. `-U` option will delete `.local/share/data/liteide/goplay` folder.
+The uninstall process don't delete go programs folder. `-U` option will delete local `liteide/goplay` folder.
 
 #### Help
 
