@@ -158,10 +158,10 @@ Remember to use commands only if a file from project is open in editor, otherwis
 Is recomanded to work in LiteIDE but Gopei set environment for go in .bashrc so is posible to use Terminal.
 
          cd $GOPATH
-         cd src/HelloWorld/
+         cd src/helloworld/
          go build
          go install
-         ~/go-programs/bin/HelloWorld
+         helloworld
 
 If the program have dependecies do go get command before go build
 
@@ -176,10 +176,10 @@ If the program have dependecies do go get command before go build
 * At name write `github.com/githubuser/projectname`
 * Open `main.go` from this project.
 * Press `` ctrl+` ``
-* Use `repo`. You will be asked for password twice. Now your project will magicaly became a repo on Github.
+* Use `tools/repo`. You will be asked for password twice. Now your project will magicaly became a repo on Github.
 * Use `git add filename` or simply `git add *` to add other files to your repo as you wish.
 * Use `git commit -m "-" -a` and `git push` to push files to Github. Note that first time you will need to use `git push origin master` but not if you use `repo` command.
-* Use `clone github.com/projectname` to clone projects.
+* Use `tools/clone github.com/projectname` to clone projects.
 
 Remember that you can't remove a repository from Gopei. You must authenticate on Github for.
 
@@ -187,7 +187,7 @@ Remember that you can't remove a repository from Gopei. You must authenticate on
 
 Real gophers make [talks](https://talks.golang.org) and [articles](https://blog.golang.org) based on Google [present](http://godoc.org/golang.org/x/tools/present) package. LiteIDE know markdown format. You just need to add the presenter.
 
-* Start LiteIDE press `` ctrl+` `` and execute `install present` only once, first time.
+* Start LiteIDE press `` ctrl+` `` and execute `tools/install present` only once, first time.
 * Create a new directory named `talks` in $GOPATH/src or in $GOPATH/src/github.com/gituser.
 * Create new project Go Present Slide File. Use Location/Browse to put it in your talks directory.
 * Open and edit your presentation (see [present](http://godoc.org/golang.org/x/tools/present) package for how to).
@@ -199,7 +199,7 @@ Real gophers make [talks](https://talks.golang.org) and [articles](https://blog.
 
 Default gdb is not proper for debugging go programs. A good debugger is [delve](https://github.com/derekparker/delve). LiteIDE has support for. All you need to do is to install the debugger.
 
-* Start LiteIDE press `` ctrl+` `` and execute once `install delve`.
+* Start LiteIDE press `` ctrl+` `` and execute once `tools/install delve`.
 * Select `Debug|debugger/delve` from LiteIDE menu.
 * Use `F5`, `F10` and `F11` to debug your code.
 
