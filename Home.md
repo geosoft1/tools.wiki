@@ -29,6 +29,12 @@
 - [Platform Specific Information](#platform-specific-information)
 - [Release Specific Information](#release-specific-information)
 - [Faq](#faq)
+  - [What exactly **is** Gopei shell?](#what-exactly-is-gopei-shell)
+  - [Gopei is a shell?](#gopei-is-a-shell)
+  - [Who should use Gopei?](who-should-use-gopei)
+  - [Why Gopei goes multi-platform now?](#why-gopei-goes-multi-platform-now)
+  - [But why Windows isn't on the list?](#but-why-windows-isn't-on-the-list)
+  - [What code name mean?](#what-code-name-mean)
 - [Articles](#articles)
 
 
@@ -281,28 +287,31 @@ Gopei is build around `bash` and `curl`. Ubuntu and OS X have them by default bu
 
 ## Faq
 
-**Q:** What exactly **is** Gopei shell?<br>
-**A:** Gopei is an installer for Go environment (compiler+LiteIDE) but also customize the IDE to bring easiest programming experience for you.
+#### What exactly **is** Gopei?
+Gopei is an installer for Go environment (compiler+LiteIDE) but also customize the IDE to bring easiest programming experience for you.
 
-**Q:** Gopei is a shell?<br>
-**A:** In a way, yes. Gopei bring a set of tools accessible from IDE to make your life better using git, debugger or other tools.
+#### Gopei is a shell?
+In a way, yes. Gopei bring a set of tools accessible from IDE to make your life better using git, debugger or other tools.
 
-**Q:** Who should use Gopei?<br>
-**A:** Basicaly Gopei was born from need to make Go language accesible to everyone with or without computer experience.
+#### Who should use Gopei?
+Basicaly Gopei was born from need to make Go language accesible to everyone with or without computer experience.
 
 So, the first target is the beginers. Also, the classroom mode can be used in teaching.
 
 Another destination is all those people who want to work simple and quickly. Golang is a simple language so tools used must be simplest too.
 
-**Q:** Why Gopei goes multi-platform ?<br>
-**A:** Next step is working in cloud. So, this was a natural step for.
+#### Why Gopei goes multi-platform now?
+Next step is working in cloud. So, this was a natural step for.
 
 Another reason is that the most golang programmers seems to use OS X so this was an important target.
 
 Also, some users work on many servers so a server mode was an interesting idea.
 
-**Q:** What code name mean?<br>
-**A:** Silly names are funny. From now Gopei code name will reflect the most interesting idea implemented in that version.
+#### But why Windows isn't on the list?
+Due different architecture and especially because the missing tools, Windows need a totally different approach. No plans to porting. 
+
+#### What code name mean?
+Silly names are funny. From now Gopei code name will reflect the most interesting idea implemented in that version.
 
 So, the first code name mean one script for many operating systems (The Convergence).
 
