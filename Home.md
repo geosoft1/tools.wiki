@@ -1,3 +1,8 @@
+<div align=right>
+<h3><i>"Simplicity is complicated"</i><br>
+- Rob Pike
+</div>
+
 ##Table of contents
 
 - [Getting started with Gopei](#getting-started-with-gopei)
@@ -23,6 +28,7 @@
 - [Known issues](#known-issues)
 - [Platform Specific Information](#platform-specific-information)
 - [Release Specific Information](#release-specific-information)
+- [Faq](#faq)
 - [Articles](#articles)
 
 
@@ -192,7 +198,7 @@ Real gophers make [talks](https://talks.golang.org) and [articles](https://blog.
 * Create new project Go Present Slide File. Use Location/Browse to put it in your talks directory.
 * Open and edit your presentation (see [present](http://godoc.org/golang.org/x/tools/present) package for how to).
 * Execute `present` to start presentation server.
-* Go to `View|WebKitBrowser` menu or in your favorite browser open [http://127.0.0.1:3999](http://127.0.0.1:3999) and click on your `.slide` file.
+* In your favorite browser open [http://127.0.0.1:3999](http://127.0.0.1:3999) and click on your `.slide` file.
 * With the arrows keys navigate through the presentation.
 
 #### Install debugger
@@ -272,6 +278,33 @@ Gopei is build around `bash` and `curl`. Ubuntu and OS X have them by default bu
 * FreeBSD 10
 * Fedora 24
 * Sabayon 16
+
+## Faq
+
+**Q:** What exactly **is** Gopei shell?<br>
+**A:** Gopei is an installer for Go environment (compiler+LiteIDE) but also customize the IDE to bring easiest programming experience for you.
+
+**Q:** Gopei is a shell?<br>
+**A:** In a way, yes. Gopei bring a set of tools accessible from IDE to make your life better using git, debugger or other tools.
+
+**Q:** Who should use Gopei?<br>
+**A:** Basicaly Gopei was born from need to make Go language accesible to everyone with or without computer experience.
+
+So, the first target is the beginers. Also, the classroom mode can be used in teaching.
+
+Another destination is all those people who want to work simple and quickly. Golang is a simple language so tools used must be simplest too.
+
+**Q:** Why Gopei goes multi-platform ?<br>
+**A:** Next step is working in cloud. So, this was a natural step for.
+
+Another reason is that the most golang programmers seems to use OS X so this was an important target.
+
+Also, some users work on many servers so a server mode was an interesting idea.
+
+**Q:** What code name mean?<br>
+**A:** Silly names are funny. From now Gopei code name will reflect the most interesting idea implemented in that version.
+
+So, the first code name mean one script for many operating systems (The Convergence).
 
 ## Articles
 
