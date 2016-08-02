@@ -271,6 +271,11 @@ Gopei is build around `bash` and `curl`. Ubuntu and OS X have them by default bu
         pkg install bash curl git
         bash
 
+* Arch Linux need `libpng12` for LiteIDE
+
+        yaourt -S libpng12
+
+
 ## Release Specific Information
 
 **Gopei shell work with**
@@ -284,6 +289,7 @@ Gopei is build around `bash` and `curl`. Ubuntu and OS X have them by default bu
 * FreeBSD 10
 * Fedora 24
 * Sabayon 16
+* Arch Linux
 
 ## Faq
 
@@ -321,3 +327,4 @@ So, the first code name mean one script for many operating systems (The Converge
 - [https://www.edivaldobrito.com.br/como-instalar-facilmente-o-compilador-e-varios-outros-itens-relacionados-a-linguagem-go/](https://www.edivaldobrito.com.br/como-instalar-facilmente-o-compilador-e-varios-outros-itens-relacionados-a-linguagem-go/)
 - [http://sperse3.rssing.com/chan-3433311/all_p133.html](http://sperse3.rssing.com/chan-3433311/all_p133.html)
 - [http://golangweekly.com/issues/77](http://golangweekly.com/issues/77)
+- [http://www.bobses.eu/2016/08/01/programeaza-in-go-sub-linux-cu-gopei](http://www.bobses.eu/2016/08/01/programeaza-in-go-sub-linux-cu-gopei) (Romanian)
