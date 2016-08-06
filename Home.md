@@ -19,6 +19,10 @@
     - [Help](#help)
     - [Version](#version)
   - [After install](#after-install)
+  - [Tools](#tools)
+    - [Github tool](#github-tool)
+    - [Install tool](#install-tool)
+    - [Cloud tool](#cloud-tool)
   - [Using git from LiteIDE](#using-git-from-liteide)
   - [Using go from Terminal](#using-go-from-terminal)
   - [Practical example to start a colaborative project](#practical-example-to-start-a-colaborative-project)
@@ -153,17 +157,42 @@ If you use Ubuntu Unity interface right click on Gopei launcher icon show some u
 
 `` ctrl+` `` will provide a list of git commands like
 
-        git add filename                   add filename to repo
-        git commit -m "-" -a               commit changes to repo
-        git push                           push changes to Github
-        git pull                           pull changes from Github
-        tools/clone githubusername/projectname   (e.g. clone geosoft1/tools)
-        tools/repo                               create repo from your current project directory
-        tools/install                            install some useful tools like delve and presenter
+        git add filename                  add filename to repo
+        git commit -m "-" -a              commit changes to repo
+        git push                          push changes to Github
+        git pull                          pull changes from Github
 
 These commands are generally sufficient but it is possible to receive some suggestions from git server in certain situations. Use those commands when you will be asked.
 
-Remember to use commands only if a file from project is open in editor, otherwise will fail. Except from this rule `clone` command.
+#### Tools
+
+## Github tool
+
+Allow you to easy do some complicated tasks
+
+        tools/github
+
+Without parameters show a list of options.
+
+        tools/github new
+
+Create a new repo from your current project directory on `github.com`. At least one file from your project must be opened in LiteIDE before running this tool. If used from [Terminal](#using-from-terminal) change the current folder to project folder.
+
+        tools/github clone githubuser/project
+
+Clone existing project (e.g. `tools/github clone geosoft1/tools`)
+
+## Install tool
+
+        tools/install
+
+Install some useful tools like delve and presenter.
+
+## Cloud tool
+
+        tools/cloud
+
+Alow you to run and deploy remote projects. Without parameters show a list of options. Read more on the project [Wiki](https://github.com/geosoft1/tools/wiki/Cloud-tool) page.
 
 #### Using go from Terminal
 
@@ -188,10 +217,10 @@ If the program have dependecies do go get command before go build
 * At name write `github.com/githubuser/projectname`
 * Open `main.go` from this project.
 * Press `` ctrl+` ``
-* Use `tools/repo`. You will be asked for password twice. Now your project will magicaly became a repo on Github.
+* Use `tools/github new`. You will be asked for password twice. Now your project will magicaly became a repo on Github.
 * Use `git add filename` or simply `git add *` to add other files to your repo as you wish.
-* Use `git commit -m "-" -a` and `git push` to push files to Github. Note that first time you will need to use `git push origin master` but not if you use `repo` command.
-* Use `tools/clone github.com/projectname` to clone projects.
+* Use `git commit -m "-" -a` and `git push` to push files to Github. Note that first time you will need to use `git push origin master` but not if you use `tools/github new` command.
+* Use `tools/github clone githubuser/project` to clone projects.
 
 Remember that you can't remove a repository from Gopei. You must authenticate on Github for.
 
