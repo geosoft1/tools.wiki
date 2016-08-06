@@ -164,9 +164,9 @@ If you use Ubuntu Unity interface right click on Gopei launcher icon show some u
 
 These commands are generally sufficient but it is possible to receive some suggestions from git server in certain situations. Use those commands when you will be asked.
 
-#### Tools
+## Tools
 
-## Github tool
+#### Github tool
 
 Allow you to easy do some complicated tasks
 
@@ -182,13 +182,13 @@ Create a new repo from your current project directory on `github.com`. At least 
 
 Clone existing project (e.g. `tools/github clone geosoft1/tools`)
 
-## Install tool
+#### Install tool
 
         tools/install
 
 Install some useful tools like [delve](https://github.com/derekparker/delve) debugger or [presenter](https://godoc.org/golang.org/x/tools/present).
 
-## Cloud tool
+#### Cloud tool
 
         tools/cloud
 
