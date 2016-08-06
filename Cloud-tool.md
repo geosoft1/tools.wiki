@@ -11,7 +11,6 @@ Cloud tool let you run and deploy your projects on servers or even other compute
 	- [term](#term)
 	- [version](#version)
   - [Using from Terminal](#using-from-terminal)
-  - [Practical example to start a colaborative project](#practical-example-to-start-a-colaborative-project)
 - [Faq](#faq)
   - [What exactly **is** Quantum Teleporter?](#what-exactly-is-quantum-teleporter)
   - [Who should use cloud tool?](#who-should-use-cloud-tool)
@@ -128,8 +127,6 @@ Change folder to your project, if you install with  [Gopei shell](https://github
         cd ~/src/helloworld
         $GOROOT/bin/tools/cloud version
 
-## Practical example to start a colaborative project
-
 ## Faq
 
 ## What exactly **is** Quantum Teleporter?
@@ -158,7 +155,7 @@ Fancy names are funny. Teleportation concept mean one to one fully operational r
 
 ## Known issues
 
-No known issues.
+For now cloud tool work with one server at time. Are plans for one to many deploying scheme.
 
 ## Platform Specific Information
 
