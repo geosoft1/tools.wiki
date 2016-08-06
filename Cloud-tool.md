@@ -1,6 +1,6 @@
 ##Cloud tool (Quantum Teleporter)
 
-Cloud tool let you run and deploy your projects on servers or even other computers in colaborative pourposes.
+Cloud tool let you run and deploy your projects on servers or even other computers.
 
 - [Getting started with cloud tool](#getting-started-with-cloud-tool)
 - [Working with cloud tool](#working-with-cloud-tool)
