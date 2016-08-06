@@ -74,7 +74,7 @@ View LiteIDE environment bar for this.
 
 `run` remote pushed project or remote executable and view results localy. Before run this command the project must be compiled and pushed on the remote machine.
 
-Note that, if you start remote a listening project like a web server and interrupt connection from LiteIDE or Terminal, the process will still run on remote machine. Running again will get an error and this is a normal situation. Use `[kill](#kill)` command to stop remote processes.
+Note that, if you start remote a listening project like a web server and interrupt connection from LiteIDE or Terminal, the process will still run on remote machine. Running again will get an error and this is a normal situation. Use [kill](#kill) command to stop remote processes.
 
 Also note that cloud tool allow you to work remotely. If you use in you program any kind of file paths remember to use completly path or obtain from your program current path otherwise your running program will not find those files.
 
