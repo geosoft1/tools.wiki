@@ -186,7 +186,7 @@ Clone existing project (e.g. `tools/github clone geosoft1/tools`)
 
         tools/install
 
-Install some useful tools like delve and presenter.
+Install some useful tools like [delve](https://github.com/derekparker/delve) debugger or [presenter](https://godoc.org/golang.org/x/tools/present).
 
 ## Cloud tool
 
