@@ -153,18 +153,7 @@ If you use Ubuntu Unity interface right click on Gopei launcher icon show some u
 * GOPATH
 * github.com/username
 
-#### Using git from LiteIDE
-
-`` ctrl+` `` will provide a list of git commands like
-
-        git add filename                  add filename to repo
-        git commit -m "-" -a              commit changes to repo
-        git push                          push changes to Github
-        git pull                          pull changes from Github
-
-These commands are generally sufficient but it is possible to receive some suggestions from git server in certain situations. Use those commands when you will be asked.
-
-## Tools
+#### Tools
 
 #### Github tool
 
@@ -193,6 +182,17 @@ Install some useful tools like [delve](https://github.com/derekparker/delve) deb
         tools/cloud
 
 Alow you to run and deploy remote projects. Without parameters show a list of options. Read more on the project [Wiki](https://github.com/geosoft1/tools/wiki/Cloud-tool) page.
+
+#### Using git from LiteIDE
+
+`` ctrl+` `` will provide a list of git commands like
+
+        git add filename                  add filename to repo
+        git commit -m "-" -a              commit changes to repo
+        git push                          push changes to Github
+        git pull                          pull changes from Github
+
+These commands are generally sufficient but it is possible to receive some suggestions from git server in certain situations. Use those commands when you will be asked.
 
 #### Using go from Terminal
 
