@@ -131,7 +131,7 @@ Change folder to your project, if you install with  [Gopei shell](https://github
 
 ## What exactly **is** Quantum Teleporter?
 
-It is a deploy by replace tool not a versioning deploy tool. Do not use if you don't understand exactly the concept. May alter ireversible the existing remote project.
+It is a deploy by replace tool not a versioning deploy tool. Use only if you understand exactly the concept. May alter ireversible the existing project on the remote machine.
 
 ## Who should use cloud tool?
 
