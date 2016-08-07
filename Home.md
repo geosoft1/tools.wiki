@@ -283,7 +283,7 @@ Gopei is build around `bash` and `curl`. Ubuntu and OS X have them by default bu
 
         sudo apt-get install curl git
 
-* Fedora need `libpng12` for LiteIDE
+* Fedora and Centos need `libpng12` for LiteIDE
 
         sudo yum install libpng12 git
 
@@ -319,6 +319,7 @@ Gopei is build around `bash` and `curl`. Ubuntu and OS X have them by default bu
 * Fedora 24
 * Sabayon 16
 * Arch Linux
+* Centos 7
 
 ## Faq
 
