@@ -358,3 +358,5 @@ So, the first code name mean one script for many operating systems (The Converge
 - [http://sperse3.rssing.com/chan-3433311/all_p133.html](http://sperse3.rssing.com/chan-3433311/all_p133.html)
 - [http://golangweekly.com/issues/77](http://golangweekly.com/issues/77)
 - [http://www.bobses.eu/2016/08/01/programeaza-in-go-sub-linux-cu-gopei](http://www.bobses.eu/2016/08/01/programeaza-in-go-sub-linux-cu-gopei) (Romanian)
+- [http://www.bobses.eu/2016/08/08/gopei-shell-a-lansat-si-partea-de-cloud]
+(http://www.bobses.eu/2016/08/08/gopei-shell-a-lansat-si-partea-de-cloud) (Romanian)
