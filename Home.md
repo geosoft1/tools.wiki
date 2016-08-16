@@ -304,6 +304,15 @@ Gopei is build around `bash` and `curl`. Ubuntu and OS X have them by default bu
 
         yaourt -S libpng12
 
+To compile a 32 bits application on the 64 bit Linux you must install some libs.
+
+* On a Debian or Ubuntu Linux type
+
+        sudo apt-get install gcc-multilib libc6-dev-i386
+ 
+* On a Suse (SLES) / OpenSUSE Linux type
+
+        zypper in glibc-devel-32bit
 
 ## Release Specific Information
 
