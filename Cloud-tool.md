@@ -77,6 +77,11 @@ Note that, if you start remote a listening project like a web server and interru
 
 Also note that cloud tool allow you to work remotely. If you use in you program any kind of file paths remember to use completly path or obtain from your program current path otherwise your running program will not find those files.
 
+        pwd, err := filepath.Abs(filepath.Dir(os.Args[0]))
+        if err != nil {
+                os.Exit(1)
+        }
+
 Worked in LiteIDE projects executables get the project folder name. If you have, from some reasons, other executables or scripts in this folder you can execute them remote with
 
         tools/cloud run filename
