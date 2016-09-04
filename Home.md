@@ -329,6 +329,7 @@ To compile a 32 bits application on the 64 bit Linux you must install some libs.
 * Sabayon 16
 * Arch Linux
 * Centos 7
+* Raspbian (Raspberry Pi)
 
 ## Faq
 
