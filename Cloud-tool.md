@@ -69,7 +69,7 @@ You will be asked for remote server address, user and password. The current publ
 
         Remote server 192.168.88.161
         Remote user [ENTER for george] 
-        -- push ssh key to george@192.168.88.161
+        -- push ssh key to george@192.168.88.161:22
         Password 1234
         Done.
 
