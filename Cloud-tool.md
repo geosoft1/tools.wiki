@@ -5,7 +5,7 @@ Cloud tool let you run and deploy your projects on servers or on other computers
 - [Getting started with cloud tool](#getting-started-with-cloud-tool)
 - [Working with cloud tool](#working-with-cloud-tool)
   - [`.servers` file structure](#servers-file-structure)
-  - Commands
+  - [Commands](#commands)
     - [init](#init)
 	- [push](#push), [run](#run), [teleport](#teleport), [kill](#kill)
 	- [deploy](#deploy), [remove](#remove)
@@ -58,6 +58,7 @@ Note that if this file missing you will be ask to create
         Password 1234
         Done.
 
+#### Commands
 #### `init`
 
         tools/cloud init
