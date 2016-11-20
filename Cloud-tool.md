@@ -4,6 +4,7 @@ Cloud tool let you run and deploy your projects on servers or on other computers
 
 - [Getting started with cloud tool](#getting-started-with-cloud-tool)
 - [Working with cloud tool](#working-with-cloud-tool)
+  - `.servers` file structure(#servers-file-structure)
   - Commands
     - [init](#init)
 	- [push](#push), [run](#run), [teleport](#teleport), [kill](#kill)
@@ -37,6 +38,25 @@ Following commands are executed in user space with remote user rights. No root r
 Remember that before start with cloud tool you must have a ssh key without pasphrase corectly generated on your local machine. If you use [Gopei shell](https://github.com/geosoft1/tools), [install in advanced mode](https://github.com/geosoft1/tools/wiki#install-in-advanced-mode), otherwise use [ssh-keygen](https://help.github.com/articles/generating-ssh-keys/) for.
 
 Cloud tool is project oriented tool so at least one file from your project must be opened in LiteIDE before running this tool. If used from [Terminal](#using-from-terminal) change the current folder to project folder.
+
+#### `.servers` file structure
+
+Cloud tool need a `.servers` file in every project folder. First line of this file has the following structure
+
+        REMOTE_IP REMOTE_PORT REMOTE_USER
+
+e.g
+
+        192.168.88.161 2222 george
+
+Note that if this file missing you will be ask to create
+
+        Remote server 192.168.88.161
+        Remote port [ENTER for 22] 
+        Remote user [ENTER for george] 
+        -- push ssh key to george@192.168.88.161:22
+        Password 1234
+        Done.
 
 #### `init`
 
@@ -159,8 +179,6 @@ if you don't get `Done.` message check
 Fancy names are funny. Teleportation concept mean one to one fully operational replication and that is exactly what doing this tool.
 
 ## Known issues
-
-Cloud tool will work only if the remote ssh port is 22.
 
 For now cloud tool work with one server at time. Are plans for one to many deploying scheme.
 
