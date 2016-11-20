@@ -160,6 +160,8 @@ Fancy names are funny. Teleportation concept mean one to one fully operational r
 
 ## Known issues
 
+Cloud tool will work only if the remote ssh port is 22.
+
 For now cloud tool work with one server at time. Are plans for one to many deploying scheme.
 
 ## Platform Specific Information
