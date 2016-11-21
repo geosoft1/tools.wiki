@@ -4,12 +4,12 @@ Cloud tool let you run and deploy your projects on servers or on other computers
 
 - [Getting started with cloud tool](#getting-started-with-cloud-tool)
 - [Working with cloud tool](#working-with-cloud-tool)
-  - [`.servers` file structure](#servers-file-structure)
+  - [.servers file structure](#servers-file-structure)
   - [Commands](#commands)
     - [init](#init)
 	- [push](#push), [run](#run), [teleport](#teleport), [kill](#kill)
 	- [deploy](#deploy), [remove](#remove)
-	- [term](#term)
+	- [terminal](#terminal)
 	- [version](#version)
   - [Using from Terminal](#using-from-terminal)
 - [Faq](#faq)
@@ -39,13 +39,13 @@ Remember that before start with cloud tool you must have a ssh key without pasph
 
 Cloud tool is project oriented tool so at least one file from your project must be opened in LiteIDE before running this tool. If used from [Terminal](#using-from-terminal) change the current folder to project folder.
 
-#### `.servers` file structure
+#### .servers file structure
 
 Cloud tool need a `.servers` file in every project folder. First line of this file has the following structure
 
         REMOTE_IP REMOTE_PORT REMOTE_USER
 
-e.g
+e.g.
 
         192.168.88.161 2222 george
 
@@ -134,9 +134,9 @@ Before run this command the project must be compiled with remote machine archite
 
 `remove` command stop and delete the project from remote machine. Also, remove from remote machine startup.
 
-#### `term`
+#### `terminal`
 
-        tools/cloud term
+        tools/cloud terminal
 
 `term` start a ssh console on remote machine.
 
@@ -158,6 +158,10 @@ Change folder to your project, if you install with  [Gopei shell](https://github
 ## What exactly **is** Quantum Teleporter?
 
 It is a deploy by replacement tool not a versioning tool. Use only if you understand exactly the concept. May alter ireversible the existing project on the remote machine.
+
+## Why `pull` command is missing?
+
+Because is very risky. `pull` overwrite the local project and that may be bad. Cloud tool is a final deploy tool and transfer should be unidirectional.
 
 ## Who should use cloud tool?
 
