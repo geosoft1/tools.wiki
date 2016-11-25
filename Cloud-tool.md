@@ -16,6 +16,7 @@ Cloud tool let you run and deploy your projects on servers or on other computers
   - [What exactly **is** Quantum Teleporter?](#what-exactly-is-quantum-teleporter)
   - [Who should use cloud tool?](#who-should-use-cloud-tool)
   - [What code name mean?](#what-code-name-mean)
+  - [How do i delete all .servers files?](#how-do-i-delete-all-servers-files)
 - [Troubleshooting](#troubleshooting)
 - [Known issues](#known-issues)
 - [Platform Specific Information](#platform-specific-information)
@@ -169,9 +170,15 @@ All those people who want to automatize deploy on many servers, write web servic
 
 Also can be used by peoples who work colaborative and exchange or present projects.
 
+## How do i delete all .servers files?
+
+        find -name .servers -type f -delete
+
+Make sure that `-delete` is the last argument in your command otherwise it will delete **everything**.
+
 ## Troubleshooting
 
-if you don't get `Done.` message check
+If you don't get `Done.` message check
 
 - your network conectivity
 - your firewall allow ssh port
