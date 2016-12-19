@@ -7,7 +7,7 @@ Cloud tool let you run and deploy your projects on servers or on other computers
   - [.servers file structure](#servers-file-structure)
   - [Commands](#commands)
     - [init](#init)
-	- [push](#push), [run](#run), [teleport](#teleport), [kill](#kill)
+	- [push](#push), [run](#run), [detach](#detach), [teleport](#teleport), [kill](#kill)
 	- [deploy](#deploy), [remove](#remove)
 	- [terminal](#terminal)
 	- [version](#version)
@@ -108,6 +108,12 @@ Worked in LiteIDE projects executables get the project folder name. If you have,
 
         tools/cloud run filename
 
+#### `detach`
+
+        tools/cloud detach
+
+`detach` run remote pushed project or remote executable and detach ssh session.
+
 #### `teleport`
 
         tools/cloud teleport
@@ -125,7 +131,7 @@ Worked in LiteIDE projects executables get the project folder name. If you have,
 
         tools/cloud deploy
 
-Completly deploy the project on remote machine (`teleport`,`run`) and also add the main executable to remote machine startup. The project will continue running even after remote machine restart.
+Completly deploy the project on remote machine and also add the main executable to remote machine startup. The project will continue running even after remote machine restart.
 
 Before run this command the project must be compiled with remote machine architecture.
 
