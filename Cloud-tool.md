@@ -192,6 +192,11 @@ If you don't get `Done.` message check
 - if you enter right the server address,user and password
 - .servers file exist
 
+If your deployed project stops after the ssh connection close do this:
+
+        tools/cloud deploy
+        tools/cloud detach
+
 ## What code name mean?
 
 Fancy names are funny. Teleportation concept mean one to one fully operational replication and that is exactly what doing this tool.
