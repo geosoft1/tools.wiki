@@ -112,7 +112,7 @@ Worked in LiteIDE projects executables get the project folder name. If you have,
 
         tools/cloud detach
 
-`detach` run remote pushed project or remote executable and detach ssh session.
+`detach` run remote pushed project or remote executable and detach ssh session. Useful in some circumstances when the project stops after the connection close.
 
 #### `teleport`
 
