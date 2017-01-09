@@ -23,6 +23,7 @@
     - [Github tool](#github-tool)
     - [Install tool](#install-tool)
     - [Cloud tool](#cloud-tool)
+    - [Nightly build tool](#nightly-build-tool)
   - [Using git from LiteIDE](#using-git-from-liteide)
   - [Using go from Terminal](#using-go-from-terminal)
   - [Practical example to start a colaborative project](#practical-example-to-start-a-colaborative-project)
@@ -186,6 +187,32 @@ Install some useful tools like [delve](https://github.com/derekparker/delve) deb
         tools/cloud
 
 Alow you to run and deploy remote projects. Without parameters show a list of options. Read more on the project [Wiki](https://github.com/geosoft1/tools/wiki/Cloud-tool) page.
+
+#### Nightly build tool
+
+Schedule build and deploy at given period of time.
+
+        tools/nb
+
+Without parameters show a list of options.
+
+#### Add a schedule
+
+        tools/nb add
+        GOOS=linux
+        nightly build ? [ENTER @midnight | m h dom mon dow] 
+
+Posible options are `@midnight` (default) or a given date and time in `crontab` format (minute hour day_of_month month day_of_week). Use `*` if you don't want to skip a field. Example:
+
+       nightly build ? [ENTER @midnight | m h dom mon dow] 00 14 * * *
+
+**Note** that the tool detect architecture where the project will run and show it. Choose this architecture proper before starting this tool otherwise your project wont run remote. Do this from `LiteIDE:Current environment` or by setting proper `GOOS` environment variable.
+
+#### Remove schedule
+
+        tools/nb remove
+
+Remove a prior created schedule.
 
 #### Using git from LiteIDE
 
