@@ -208,7 +208,7 @@ Posible options are `@midnight` (default) or a given date and time in `crontab` 
 
 **Note** that the tool detect architecture where the project will run and show it. Choose this architecture proper before starting this tool otherwise your project wont run remote. Do this from `LiteIDE:Current environment` or by setting proper `GOOS` environment variable.
 
-**Important** Do not let your working station in standby otherwise the tool won't work.
+**Important:** Do not let your working station in standby otherwise the tool won't work.
 
 #### Remove schedule
 
