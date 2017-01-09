@@ -210,6 +210,8 @@ Posible options are `@midnight` (default) or a given date and time in `crontab` 
 
 **Important:** Do not let your working station in standby otherwise the tool won't work.
 
+You can schedule more projects at the same time on various servers.
+
 #### Remove schedule
 
         tools/nb remove
