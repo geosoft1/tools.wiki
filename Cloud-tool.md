@@ -36,7 +36,7 @@ Cloud tool use ssh/scp for connecting to remote machines. You must have a proper
 
 Following commands are executed in user space with remote user rights. No root rights are required.
 
-Remember that before start with cloud tool you must have a ssh key without pasphrase corectly generated on your local machine. If you use [Gopei shell](https://github.com/geosoft1/tools), [install in advanced mode](https://github.com/geosoft1/tools/wiki#install-in-advanced-mode), otherwise use [ssh-keygen](https://help.github.com/articles/generating-ssh-keys/) for.
+Remember that before start with cloud tool you must have a ssh key with a pasphrase corectly generated on your local machine. If you use [Gopei shell](https://github.com/geosoft1/tools), [install in advanced mode](https://github.com/geosoft1/tools/wiki#install-in-advanced-mode), otherwise use [ssh-keygen](https://help.github.com/articles/generating-ssh-keys/) for.
 
 Cloud tool is project oriented tool so at least one file from your project must be opened in LiteIDE before running this tool. If used from [Terminal](#using-from-terminal) change the current folder to project folder.
 
