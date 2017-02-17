@@ -308,13 +308,13 @@ Also, check [Platform Specific Information](#platform-specific-information) for 
 
 ## Platform Specific Information
 
-Gopei is build around `bash` and `curl`. Ubuntu and OS X have them by default but other systems may need to install them. Also you may need to install `git`. See your package manager to find howto (a few examples below):
+Gopei is build around `bash` and `curl`. Also you may need to install `git`. See your package manager to find howto (a few examples below):
 
 * Install `git` on OS X
 
         xcode-select --install
  
-* Trisquel, Debian, Kubuntu and Mint need `curl` and `git`
+* Trisquel, Debian, Ubuntu 16.04.2+, Kubuntu and Mint need `curl` and `git`
 
         sudo apt-get install curl git
 
