@@ -9,7 +9,7 @@ Cloud tool let you run and deploy your projects on servers or on other computers
     - [init](#init)
 	- [push](#push), [run](#run), [detach](#detach), [teleport](#teleport), [kill](#kill)
 	- [deploy](#deploy), [remove](#remove)
-        - [backup](#backup)
+	- [backup](#backup)
 	- [terminal](#terminal)
 	- [version](#version)
   - [Using from Terminal](#using-from-terminal)
@@ -164,6 +164,16 @@ Delete existing backup folders from the remote machine. Without arguments no fol
         tools/cloud backup remove backup-george*         # remove any existing folder made by user `george`
         tools/cloud backup remove backup-george@ao765*   # remove any existing made from george's machine 
 
+**Mirroring**
+
+        tools/cloud backup mirror
+
+Mirror backup are made. On the remote machine a forder named `backup` is made. This folder contain one-to-one mirror copy of local `GOPATH/src folder`.
+
+Note that if you use backup tool from more than one machine on one backup server don't use mirror backup, instead use versioned backup. Remember that this is a quick backup tool not a very sofisticated backup software.
+
+Backup tool don't use differences or compresion but [teleportation](#what-exactly-is-quantum-teleporter) mechanism.
+
 #### `terminal`
 
         tools/cloud terminal
@@ -204,6 +214,10 @@ Also can be used by peoples who work colaborative and exchange or present projec
         find -name .servers -type f -delete
 
 Make sure that `-delete` is the last argument in your command otherwise it will delete **everything**.
+
+## Why backup tool is part of cloud tool?
+
+Simply because mostly the code is shared with cloud tool.
 
 ## Troubleshooting
 
