@@ -9,6 +9,7 @@ Cloud tool let you run and deploy your projects on servers or on other computers
     - [init](#init)
 	- [push](#push), [run](#run), [detach](#detach), [teleport](#teleport), [kill](#kill)
 	- [deploy](#deploy), [remove](#remove)
+        - [backup](#backup)
 	- [terminal](#terminal)
 	- [version](#version)
   - [Using from Terminal](#using-from-terminal)
@@ -50,14 +51,7 @@ e.g.
 
         192.168.88.161 2222 george
 
-Note that if this file missing you will be ask to create
-
-        Remote server 192.168.88.161
-        Remote port [ENTER for 22] 
-        Remote user [ENTER for george] 
-        -- push ssh key to george@192.168.88.161:22
-        Password 1234
-        Done.
+Note that if this file missing you will be ask to create.
 
 #### Commands
 #### `init`
@@ -71,7 +65,7 @@ You will be asked for remote server address, user and password. The current publ
         Remote server 192.168.88.161
         Remote user [ENTER for george] 
         -- push ssh key to george@192.168.88.161:22
-        Password 1234
+        george@192.168.88.164's password: 1234
         Done.
 
 If you get `lost connection` see [troubleshooting](#troubleshooting)
@@ -79,6 +73,8 @@ If you get `lost connection` see [troubleshooting](#troubleshooting)
 `.servers` file are also created in local project folder and will keep this informations but not the password. Further cloud commands will use this file.
 
 Delete the `.servers` file and run `tools/cloud init` again to connect to other machines. Also you can modify the file to switch the server runtime.
+
+Note that the `init` funtion is invoked automaticaly if no connection is found by the other commands.
 
 #### `push`
 
@@ -140,6 +136,33 @@ Before run this command the project must be compiled with remote machine archite
         tools/cloud remove
 
 `remove` command stop and delete the project from remote machine. Also, remove from remote machine startup.
+
+#### `backup`
+
+Completly save the GOPATH on remote machine. Backup can be mirrored or versioned (default).
+
+Backup tool use a `.backup` config file with the same structure as `.servers` file. `.backup` config file is found in the `GOPATH/src` folder.
+
+        tools/cloud backup
+
+Versioned backup. On remote machine a folder named `backup-USERNAME@MACHINENAME-datetime` will be created.
+
+        tools/cloud backup init
+
+Initialize or reinitialize the connection with a remote machine.
+
+        tools/cloud backup list
+
+List existing backup folders from the remote machine.
+
+        tools/cloud backup remove
+
+Delete existing backup folders from the remote machine. Without arguments no folder will be removed. Posible argument is backup folder mask eg.:
+
+        tools/cloud backup remove backup                 # this will remove only the existing backup folder
+        tools/cloud backup remove backup-*               # remove any existing folder starting with `backup-` 
+        tools/cloud backup remove backup-george*         # remove any existing folder made by user `george`
+        tools/cloud backup remove backup-george@ao765*   # remove any existing made from george's machine 
 
 #### `terminal`
 
