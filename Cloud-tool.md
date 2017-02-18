@@ -145,7 +145,11 @@ Backup tool use a `.backup` config file with the same structure as `.servers` fi
 
         tools/cloud backup
 
-Versioned backup. On remote machine a folder named `backup-USERNAME@MACHINENAME-datetime` will be created.
+Versioned backup. On remote machine a folder named `backup-USERNAME@MACHINENAME-datetime` will be created eg.:
+
+        backup-george@ao756-180220173221
+
+mean backup from user and machine `george@ao756` at 18 Feb 2017, `3221` minutes,seconds for making unique the folder name.  
 
         tools/cloud backup init
 
