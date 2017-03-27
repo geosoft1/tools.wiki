@@ -3,7 +3,7 @@
 - Rob Pike
 </div>
 
-##Table of contents
+## Table of contents
 
 - [Getting started with Gopei](#getting-started-with-gopei)
 - [Working with Gopei](#working-with-gopei)
