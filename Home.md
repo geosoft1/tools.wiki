@@ -202,7 +202,7 @@ Without parameters show a list of options.
         GOOS=linux
         nightly build ? [ENTER @midnight | m h dom mon dow] 
 
-Posible options are `@midnight` (default) or a given date and time in `crontab` format (minute hour day_of_month month day_of_week). Use `*` if you don't want to skip a field. Example:
+Posible options are `@midnight` (default) or a given date and time in `crontab` format (minute hour day_of_month month day_of_week). Use `*` if you want to skip a field. Example:
 
        nightly build ? [ENTER @midnight | m h dom mon dow] 00 14 * * *
 
