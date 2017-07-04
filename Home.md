@@ -389,7 +389,7 @@ Another reason is that the most golang programmers seems to use OS X so this was
 Also, some users work on many servers so a server mode was an interesting idea.
 
 #### But why Windows isn't on the list?
-Due different architecture and especially because the missing tools, Windows need a totally different approach. No plans to porting. 
+Due different architecture and especially because the missing tools, Windows need a totally different approach. No plans to porting but can work under [Windows Subsystem for Linux](https://msdn.microsoft.com/en-us/commandline/wsl/install_guide) (untested). 
 
 #### What code name mean?
 Silly names are funny. From now Gopei code name will reflect the most interesting idea implemented in that version.
