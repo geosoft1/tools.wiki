@@ -19,7 +19,6 @@ Cloud tool let you run and deploy your projects on servers or on other computers
   - [What code name mean?](#what-code-name-mean)
   - [How do i delete all .servers files?](#how-do-i-delete-all-servers-files)
 - [Troubleshooting](#troubleshooting)
-- [Known issues](#known-issues)
 - [Platform Specific Information](#platform-specific-information)
 - [Disclaimer](#disclaimer)
 
@@ -241,10 +240,6 @@ If your deployed project stops after the ssh connection close do this:
 ## What code name mean?
 
 Fancy names are funny. Teleportation concept mean one to one fully operational replication and that is exactly what doing this tool.
-
-## Known issues
-
-For now cloud tool work with one server at time. Are plans for one to many deploying scheme.
 
 ## Platform Specific Information
 
