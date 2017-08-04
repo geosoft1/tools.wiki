@@ -404,4 +404,4 @@ So, the first code name mean one script for many operating systems (The Converge
 - [http://golangweekly.com/issues/77](http://golangweekly.com/issues/77)
 - [http://www.bobses.eu/2016/08/01/programeaza-in-go-sub-linux-cu-gopei](http://www.bobses.eu/2016/08/01/programeaza-in-go-sub-linux-cu-gopei) (Romanian)
 - [http://www.bobses.eu/2016/08/08/gopei-shell-a-lansat-si-partea-de-cloud]
-(http://www.bobses.eu/2016/08/08/gopei-shell-a-lansat-si-partea-de-cloud) (Romanian)
+http://www.bobses.eu/2016/08/08/gopei-shell-a-lansat-si-partea-de-cloud) (Romanian)
