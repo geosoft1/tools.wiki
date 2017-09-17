@@ -235,6 +235,7 @@ If you don't get `Done.` message check
 If your deployed project stops after the ssh connection close do this:
 
         tools/cloud deploy
+        tools/cloud kill
         tools/cloud detach
 
 ## What code name mean?
