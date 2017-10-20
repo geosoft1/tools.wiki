@@ -313,10 +313,14 @@ Gopei is build around `bash` and `curl`. Also you may need to install `git`. See
 * Install `git` on OS X
 
         xcode-select --install
- 
+
 * Trisquel, Debian, Ubuntu 16.04.2+, Kubuntu and Mint need `curl` and `git`
 
         sudo apt-get install curl git
+
+* Ubuntu 17+ need `libpng12` which miss from official repository
+
+        wget -q -O /tmp/libpng12.deb http://mirrors.kernel.org/ubuntu/pool/main/libp/libpng/libpng12-0_1.2.54-1ubuntu1_amd64.deb && dpkg -i /tmp/libpng12.deb && rm /tmp/libpng12.deb
 
 * Fedora and Centos need `libpng12` for LiteIDE
 
