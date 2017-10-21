@@ -158,7 +158,7 @@ If you use Ubuntu Unity interface right click on Gopei launcher icon show some u
 * GOPATH
 * github.com/username
 
-If you use new Ubuntu Gnome interface search in dash LiteIDE and add to favorite.
+If you use the new Ubuntu Gnome interface, search in dash LiteIDE and add to favorite.
  
 Starting with Go 1.9 Mac users need to choose `darwin64-home` environment in LiteIDE otherwise the programs won't compile or run.
 
