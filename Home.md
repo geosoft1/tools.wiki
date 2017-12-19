@@ -26,6 +26,7 @@
     - [Nightly build tool](#nightly-build-tool)
   - [Using git from LiteIDE](#using-git-from-liteide)
   - [Using go from Terminal](#using-go-from-terminal)
+  - [Using toolbox from Terminal](#using-toolbox-from-terminal)
   - [Practical example to start a colaborative project](#practical-example-to-start-a-colaborative-project)
   - [Make talks and articles](#make-talks-and-articles)
   - [Install debugger](#install-debugger)
@@ -246,6 +247,12 @@ Is recomanded to work in LiteIDE but Gopei set environment for go in .bashrc so 
 If the program have dependecies do go get command before go build
 
          go get github.com/user/repository
+
+#### Using toolbox from Terminal
+
+Run follow command after install
+
+         find ~/go/bin/tools/* -exec ln -s "{}" go/bin/ ';'
 
 #### Practical example to start a colaborative project
 
