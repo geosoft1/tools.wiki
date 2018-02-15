@@ -8,7 +8,7 @@ Cloud tool let you run and deploy your projects on servers or on other computers
   - [Commands](#commands)
     - [init](#init)
 	- [push](#push), [run](#run), [detach](#detach), [teleport](#teleport), [kill](#kill)
-	- [deploy](#deploy), [remove](#remove)
+	- [deploy](#deploy), [delete](#delete), [remove](#remove)
 	- [backup](#backup)
 	- [terminal](#terminal)
 	- [version](#version)
@@ -129,6 +129,9 @@ Worked in LiteIDE projects executables get the project folder name. If you have,
 Completly deploy the project on remote machine and also add the main executable to remote machine startup. The project will continue running even after remote machine restart.
 
 Before run this command the project must be compiled with remote machine architecture.
+#### `delete`
+
+Delete the project from remote machine. Doesn't affect the startup of the machine.
 
 #### `remove`
 
