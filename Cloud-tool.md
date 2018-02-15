@@ -131,7 +131,7 @@ Completly deploy the project on remote machine and also add the main executable 
 Before run this command the project must be compiled with remote machine architecture.
 #### `delete`
 
-Delete the project from remote machine. Doesn't affect the startup of the machine.
+Stop and delete the project from remote machine. Doesn't affect the startup of the machine.
 
 #### `remove`
 
