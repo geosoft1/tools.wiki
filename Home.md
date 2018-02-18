@@ -31,6 +31,9 @@
   - [Make talks and articles](#make-talks-and-articles)
   - [Install debugger](#install-debugger)
 - [Troubleshooting](#troubleshooting)
+  - [Sourceforge](#sourceforge)
+  - [Qt](#qt)
+  - [gocode](#gocode)
 - [Known issues](#known-issues)
 - [Platform Specific Information](#platform-specific-information)
 - [Release Specific Information](#release-specific-information)
@@ -292,6 +295,8 @@ Default gdb is not proper for debugging go programs. A good debugger is [delve](
 
 ## Troubleshooting
 
+### Sourceforge
+
         sourceforge.com website is temporarily in static offline mode.
 
         github.com website is temporarily in static offline mode.
@@ -305,11 +310,20 @@ Due to maintenance procedure those sites may be inaccessible. You must try later
 
 You enter a wrong password. Reinstall and check the password.
 
+### Qt
+
 Note that are sistems where Qt may conflict. Just remove Qt from LiteIDE if wont start or use `-q`.
 
         rm liteide/lib/liteide/libQt*.*
 
 Also, check [Platform Specific Information](#platform-specific-information) for prequisites needed on some systems.
+
+### gocode
+
+If `gocode` from LiteIDE don't handle newest versions of Go compiler just update it.
+
+       go get github.com/nsf/gocode
+       mv bin/gocode liteide/bin/
 
 ## Known issues
 
