@@ -431,5 +431,5 @@ So, the first code name mean one script for many operating systems (The Converge
 - [https://www.edivaldobrito.com.br/como-instalar-facilmente-o-compilador-e-varios-outros-itens-relacionados-a-linguagem-go/](https://www.edivaldobrito.com.br/como-instalar-facilmente-o-compilador-e-varios-outros-itens-relacionados-a-linguagem-go/)
 - [http://sperse3.rssing.com/chan-3433311/all_p133.html](http://sperse3.rssing.com/chan-3433311/all_p133.html)
 - [http://golangweekly.com/issues/77](http://golangweekly.com/issues/77)
-- [http://www.bobses.eu/2016/08/01/programeaza-in-go-sub-linux-cu-gopei](http://www.bobses.eu/2016/08/01/programeaza-in-go-sub-linux-cu-gopei) (Romanian)
-- [http://www.bobses.eu/2016/08/08/gopei-shell-a-lansat-si-partea-de-cloud](http://www.bobses.eu/2016/08/08/gopei-shell-a-lansat-si-partea-de-cloud) (Romanian)
+- [https://www.despre-linux.eu/programeaza-in-go-sub-linux-cu-gopei/](https://www.despre-linux.eu/programeaza-in-go-sub-linux-cu-gopei/) (Romanian)
+- [https://www.despre-linux.eu/gopei-shell-a-lansat-si-partea-de-cloud/](https://www.despre-linux.eu/gopei-shell-a-lansat-si-partea-de-cloud/) (Romanian)
