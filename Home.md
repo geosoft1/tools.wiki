@@ -383,7 +383,7 @@ To compile a 32 bits application on the 64 bit Linux you must install some libs.
 **Gopei shell work with**
 
 * OS X 10.11 El Capitan
-* Ubuntu 12, 14, 16, 17, +Server, Lubuntu 16, Kubuntu 16
+* Ubuntu 12, 14, 16, 18, +Server, Lubuntu/Kubuntu 16+
 * Debian 8
 * Mint 17
 * Trisquel 7
@@ -393,7 +393,7 @@ To compile a 32 bits application on the 64 bit Linux you must install some libs.
 * Sabayon 16
 * Arch Linux
 * Centos 7
-* Raspbian (Raspberry Pi)
+* Raspbian (Raspberry Pi3)
 
 ## Faq
 
