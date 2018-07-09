@@ -425,6 +425,10 @@ Silly names are funny. From now Gopei code name will reflect the most interestin
 
 So, the first code name mean one script for many operating systems (The Convergence).
 
+#### Gopei don't install the last IDE. Why?
+
+It's not outdated. From compatibility reasons some versions of IDE work or not on some Linux distros. So, i prefer to have an error free tool instead an up to date one. Don't be afraid, are not so big differences between installed version and the last.
+
 ## Articles
 
 - [http://www.webupd8.org/2014/09/easily-install-latest-golang-compiler.html](http://www.webupd8.org/2014/09/easily-install-latest-golang-compiler.html)
