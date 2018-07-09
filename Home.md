@@ -44,6 +44,7 @@
   - [Why Gopei goes multi-platform now?](#why-gopei-goes-multi-platform-now)
   - [But why Windows isn't on the list?](#but-why-windows-isnt-on-the-list)
   - [What code name mean?](#what-code-name-mean)
+  - [Gopei don't install the last IDE. Why?](#gopei-don-t-install-the-last-ide-why)
 - [Articles](#articles)
 
 
