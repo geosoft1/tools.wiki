@@ -1,5 +1,3 @@
-## Cloud4 tool
-
 Cloud tool can easy used typing
 
         tools/cloud4
