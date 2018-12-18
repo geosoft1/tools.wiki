@@ -165,6 +165,10 @@ Stop and delete the project from remote machine. Doesn't affect the startup of t
 
 Version of this tool.
 
+#### .config
+
+A dot name for the configuration file. This name will be concatenated with `.config` base resulting the final file name (eg:`.config.home`). If no name is given the default configuration will be named `.config`.
+
 ## Using from Terminal
 
 Change folder to your project and run `cloud [options]`.
