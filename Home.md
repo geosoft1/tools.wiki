@@ -35,7 +35,7 @@
   - [What code name mean?](#what-code-name-mean)
   - [Gopei don't install the last IDE. Why?](#gopei-dont-install-the-last-ide-why)
   - [I don't like default IDE. What shoud i do?](#i-dont-like-default-ide-what-shoud-i-do)
-  - [What about this token](#what-ablout-this-token)
+  - [What about personal access token?](#what-about-personal-access-token)
 - [Articles](#articles)
 
 
@@ -360,12 +360,15 @@ To compile a 32 bits application on the 64 bit Linux you must install some libs.
 ## Faq
 
 #### What exactly **is** Gopei?
+
 Gopei is an installer for Go environment (compiler+IDE) but also customize the IDE to bring best programming experience for you.
 
 #### Gopei is a shell?
+
 In a way, yes. Gopei bring a set of tools accessible from IDE to make your life better using git, debugger or other tools.
 
 #### Who should use Gopei?
+
 Basicaly Gopei was born from need to make Go language accesible to everyone with or without computer experience.
 
 So, the first target is the beginers. Also, the classroom mode can be used in teaching.
@@ -373,6 +376,7 @@ So, the first target is the beginers. Also, the classroom mode can be used in te
 Another destination is all those people who want to work simple and quickly. Golang is a simple language so tools used must be simplest too.
 
 #### Why Gopei goes multi-platform now?
+
 Next step is working in cloud. So, this was a natural step for.
 
 Another reason is that the most golang programmers seems to use OS X so this was an important target.
@@ -380,9 +384,11 @@ Another reason is that the most golang programmers seems to use OS X so this was
 Also, some users work on many servers so a server mode was an interesting idea.
 
 #### But why Windows isn't on the list?
+
 Due different architecture and especially because the missing tools, Windows need a totally different approach. No plans to porting but can work under [Windows Subsystem for Linux](https://msdn.microsoft.com/en-us/commandline/wsl/install_guide) (untested). 
 
 #### What code name mean?
+
 Silly names are funny. From now Gopei code name will reflect the most interesting idea implemented in that version.
 
 So, the first code name mean one script for many operating systems (The Convergence).
@@ -395,9 +401,9 @@ It's not outdated. From compatibility reasons some versions of IDE work or not o
 
 No problem, just use `gopei -sg` meaning server mode with all tols available and next install your favorite IDE. Go environment and tools will be available from your favorite IDE.
 
-#### What about this token
+#### What about personal access token?
 
-Github [deprecated](https://developer.github.com/v3/auth/#basic-authentication) basic authentication with password. Instead of this you must use tokens (see [Creating a personal access token for the command line](https://help.github.com/en/github/authenticating-to-github/creating-a-personal-access-token-for-the-command-line)).
+Github [deprecated](https://developer.github.com/v3/auth/#basic-authentication) basic authentication with password for some endpoints. Instead of this you must use tokens (see [Creating a personal access token for the command line](https://help.github.com/en/github/authenticating-to-github/creating-a-personal-access-token-for-the-command-line)).
 
 ## Articles
 
