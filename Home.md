@@ -35,6 +35,7 @@
   - [What code name mean?](#what-code-name-mean)
   - [Gopei don't install the last IDE. Why?](#gopei-dont-install-the-last-ide-why)
   - [I don't like default IDE. What shoud i do?](#i-dont-like-default-ide-what-shoud-i-do)
+  - [What about this token](#what-ablout-this-token)
 - [Articles](#articles)
 
 
@@ -393,6 +394,10 @@ It's not outdated. From compatibility reasons some versions of IDE work or not o
 #### I don't like default IDE. What shoud i do?
 
 No problem, just use `gopei -sg` meaning server mode with all tols available and next install your favorite IDE. Go environment and tools will be available from your favorite IDE.
+
+#### What about this token
+
+Github [deprecated](https://developer.github.com/v3/auth/#basic-authentication) basic authentication with password. Instead of this you must use tokens (see [Creating a personal access token for the command line](https://help.github.com/en/github/authenticating-to-github/creating-a-personal-access-token-for-the-command-line)).
 
 ## Articles
 
