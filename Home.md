@@ -85,9 +85,9 @@ Also you must provide a password. You also may set no password or for simplicity
         Enter passphrase (empty for no passphrase): 
         Enter same passphrase again: 
 
-Next you will be asked for Github account password. Do not confuse with previous password.
+Next you will be asked for Github account token (see [Creating a personal access token for the command line](https://help.github.com/en/github/authenticating-to-github/creating-a-personal-access-token-for-the-command-line)).
 
-        Password:
+        Token:
 
 Now the new key are deployed on Github. You will be asked again for phassphrase to check if the key work.
 
@@ -212,12 +212,12 @@ Alow you to run and deploy remote projects. Without parameters show a list of op
 
 * Create a git acoount on Github.
 * Open Terminal and run `./gopei -g`
-* Enter user, email and password used with Github and wait setup to complete.
+* Enter user, email and token used with Github and wait setup to complete.
 * Start LiteIDE and create new project Go1 Simple Project.
 * At name write `github.com/githubuser/projectname`
 * Open `main.go` from this project.
 * Press `` ctrl+` ``
-* Use `github new`. You will be asked for password twice. Now your project will magicaly became a repo on Github.
+* Use `github new`. You will be asked for token. Now your project will magicaly became a repo on Github.
 * Use `git add filename` or simply `git add *` to add other files to your repo as you wish.
 * Use `git commit -m "-" -a` and `git push` to push files to Github. Note that first time you will need to use `git push origin master` but not if you use `github new` command.
 * Use `github clone githubuser/project` to clone projects.
@@ -265,7 +265,7 @@ Also try later, Github mentenance :(
 
         Permission denied (publickey).
 
-You enter a wrong password. Reinstall and check the password.
+You enter a wrong token. Reinstall and check the token.
 
 #### qt
 
